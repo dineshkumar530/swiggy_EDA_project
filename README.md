@@ -1,6 +1,6 @@
 # Swiggy Exploratory Data Analysis
 
-![Swiggy Dashboard](swiggy_dashboard.png.png)
+![Swiggy Dashboard](swiggy_dashboard.png)
 
 Exploratory Data Analysis of a Swiggy restaurant dataset across nine
 Indian cities, using Python, MySQL, and Power BI.
